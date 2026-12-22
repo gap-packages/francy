@@ -67,7 +67,7 @@
         in non interactive mode (meaning no communication with GAP, the semantic model is loaded, e.g., as a json file),
         or within &Jupyter; environments, in interactive mode, using the &JupyterKernel;.
         For more information, please check the 
-        <URL Text="JavaScript Documentation">https://gap-packages.github.io/francy/doc/js/doc/index.html</URL>.
+        <URL Text="JavaScript Documentation">https://web.archive.org/web/20200927215833/https://gap-packages.github.io/francy/doc/js/doc/index.html</URL>.
     </Section>
 
     <Section>
