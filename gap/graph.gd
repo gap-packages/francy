@@ -2,7 +2,7 @@
 # francy: Interactive Discrete Mathematics in GAP
 #
 #! @Chapter Francy Graphs
-#! A graph is visual representation or a diagram that represents data or values in an organized mode.
+#! A graph is a visual representation or a diagram that represents data or values in an organized mode.
 #! With Francy, it is possible to build direct and indirect <C>Graphs</C>.
 #! <P/>
 #! Please see examples section.
@@ -253,7 +253,7 @@ DeclareOperation("GetLinks", [IsFrancyGraph]);
 
 
 #! @Section Global
-#! In this section we show all Global Callback Francy Records for multi purpose.
+#! In this section we show all Global Callback Francy Records for multiple purposes.
 
 #! @Description
 #! The various types of <C>Graph</C> supported.
@@ -322,13 +322,13 @@ InstallMethod(Title, "shape", [IsShape], o -> o!.title);
 InstallMethod(SetTitle, "shape, string", [IsShape, IsString], function(o, s) o!.title := s; end);
 
 #! @Description
-#! The <C>Color</C> of the current <C>Shape</C>. This should be an hexadecimal colour value, e.g.: #ff0000
+#! The <C>Color</C> of the current <C>Shape</C>. This should be a hexadecimal colour value, e.g.: #ff0000
 #! @Returns <C>IsInt</C>
 DeclareAttribute("Color", IsShape);
 #
 InstallMethod(Color, "shape", [IsShape], o -> o!.color);
 #! @Description
-#! Sets the <C>Color</C> value. This should be an hexadecimal colour value, e.g.: #ff0000
+#! Sets the <C>Color</C> value. This should be a hexadecimal colour value, e.g.: #ff0000
 #! @Arguments IsShape, IsString
 InstallMethod(SetColor, "shape, string", [IsShape, IsString], function(o, s) o!.color := s; end);
 
@@ -399,7 +399,7 @@ DeclareAttribute("Simulation", IsFrancyGraph);
 #
 InstallMethod(Simulation, "graph", [IsFrancyGraph], o -> o!.simulation);
 #! @Description
-#! Sets the <C>Simulation</C> behavior, as per de description above.
+#! Sets the <C>Simulation</C> behavior, as per the description above.
 #! @Arguments IsCanvas, IsBool
 InstallMethod(SetSimulation, "graph, boolean", [IsFrancyGraph, IsBool], function(o, b) o!.simulation := b; end);
 

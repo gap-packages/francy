@@ -165,7 +165,7 @@ DeclareOperation("YAxis", [IsAxisScaleType, IsString, IsList]);
 
 
 #! @Section Global
-#! In this section we show all Global Chart Francy Records for multi purpose.
+#! In this section we show all Global Chart Francy Records for multiple purposes.
 
 #! @Description
 #! The various types of <C>Chart</C> supported.

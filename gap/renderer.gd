@@ -4,10 +4,10 @@
 #! @Chapter Francy Renderers
 #! <C>FrancyRenderer</C> is an object that holds the renderer name to be used by the client to display the graphics.
 #! <P/>
-#! Francy JS allows users to switch between renderers in runtime, but if the renderer is specified in the GAP code,
+#! Francy JS allows users to switch between renderers at runtime, but if the renderer is specified in the GAP code,
 #! then the user won't be able to switch between renderers on the client side.
 #! <P/>
-#! This implementation knows only about the official supported renderers: <C>D3</C>, <C>Vis</C> and <C>Graphviz</C>.
+#! This implementation knows only about the officially supported renderers: <C>D3</C>, <C>Vis</C> and <C>Graphviz</C>.
 #! Please see Francy-JS for client implementation.
 
 
@@ -68,7 +68,7 @@ DeclareOperation("FrancyRenderer", [IsFrancyRendererType]);
 
 
 #! @Section Global
-#! In this section we show all Global FrancyRendererType records for multi purpose.
+#! In this section we show all Global FrancyRendererType records for multiple purposes.
 
 #! @Description
 #! The various types of <C>FrancyRendererType</C> supported.
