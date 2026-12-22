@@ -16,10 +16,10 @@
 #! To map required and optional attributes from the schema into GAP code, the implementation follows the following criteria:
 #! - Object creation requests mandatory attributes, i.e. required with no default value, e.g. canvas:=Canvas("Title")
 #! - Object creation accepts an object of defaults, i.e. default values for mandatory fields but that might repeat throughout the creation of multiple similar objects, e.g. defaults:=DefaultCanvas; defaults!.zoomToFit:=false; canvas:=Canvas("Title",defaults); Where DefaultCanvas contains defaults for width (800) and height (600)
-#! - Attributes associated with the object that can be set, .i.e. optional with no defaults, e.g. canvas:=Canvas("Title"); SetTexTypesetting(canvas,true);
-#! The API follows common GAP naming conventions and adding objects is done using Add(objectHolder,object) and removing object is done using Remove(objectHolder,object).
+#! - Attributes associated with the object that can be set, i.e. optional with no defaults, e.g. canvas:=Canvas("Title"); SetTexTypesetting(canvas,true);
+#! The API follows common GAP naming conventions and adding objects is done using Add(objectHolder,object) and removing objects is done using Remove(objectHolder,object).
 #! <P/>
-#! Although Francy has the concept of a <C>Graph</C>, it does not implement any Mathematics Graphs Theory.
+#! Although Francy has the concept of a <C>Graph</C>, it does not implement any mathematical graph theory.
 #! <P/>
 #! Please see Francy-JS for client implementation.
 

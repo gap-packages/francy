@@ -67,7 +67,7 @@ DeclareOperation("FrancyMessage", [IsFrancyMessageType, IsString, IsString]);
 
 
 #! @Section Global
-#! In this section we show all Global FrancyMessage Records for multi purpose.
+#! In this section we show all Global FrancyMessage Records for multiple purposes.
 
 #! @Description
 #! The various types of <C>FrancyMessage</C> supported.

@@ -81,7 +81,7 @@ See [Jupyter GAP Kernel](https://github.com/gap-packages/JupyterKernel) for more
 
 ## Releasing
 
-All developments should happen on the branch `develop` and this should be merged into `master` when one is happy to release.
+All development should happen on the branch `develop` and this should be merged into `master` when one is happy to release.
 
 To release, the official [ReleaseTools](https://github.com/gap-system/ReleaseTools) procedure should be followed.
 

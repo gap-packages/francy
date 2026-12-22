@@ -145,7 +145,7 @@ DeclareOperation("Trigger", [IsString]);
 
 
 #! @Section Globals
-#! In this section we show the Global Callback Francy Records for multi purpose.
+#! In this section we show the Global Callback Francy Records for multiple purposes.
 
 #! @Description
 #! This <C>rec</C> holds all the records registered within a <C>Menu</C> and <C>Shape</C>.
@@ -208,7 +208,7 @@ InstallMethod(SetValue, "requiredArg, string", [IsRequiredArg, IsString], functi
 
 #! @Description
 #! This will display a confirmation message before any <C>Callback</C> is executed.
-#! @Returns a <C>IsString</C> with the message to be shown to the user before the <C>Callback</C> execution.
+#! @Returns an <C>IsString</C> with the message to be shown to the user before the <C>Callback</C> execution.
 DeclareAttribute("ConfirmMessage", IsCallback);
 #
 InstallMethod(ConfirmMessage, "callback", [IsCallback], o -> o!.confirm);

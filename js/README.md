@@ -90,7 +90,7 @@ mcmartins@local:~/francy/js/packages/francy-extension-jupyterlab $ cd ~/francy/n
 mcmartins@local:~/francy/notebooks $ jupyter lab --ip=0.0.0.0 --port=8080 --no-browser
 ```
 
-In alternative, if you do not want to install all the dependencies on your own laptop, the `dev-Dockerfile` can be used to build an image of the whole environment:
+Alternatively, if you do not want to install all the dependencies on your own laptop, the `dev-Dockerfile` can be used to build an image of the whole environment:
 
 ```bash
 mcmartins@local:~/francy $ docker build -t francy:develop -f dev-Dockerfile .
@@ -123,7 +123,7 @@ To update the Python PyPi.org package version please update the version on:
 
 | Directory                            | Description                                                        |
 |:-------------------------------------|:-------------------------------------------------------------------|
-| packages                             | contains the packages that builds up francy-js                     |
+| packages                             | contains the packages that build up francy-js                     |
 | packages/francy                      | contains the base components of Francy                             |
 | packages/francy-core                 | contains the core components of Francy                             |
 | packages/francy-extension-browser    | contains the browser extension classes, for browser integration    |

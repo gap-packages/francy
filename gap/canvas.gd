@@ -2,7 +2,7 @@
 # francy: Interactive Discrete Mathematics in GAP
 #
 #! @Chapter Francy Canvas
-#! A <C>Canvas</C> is an area where the graphics representation of Francy live.
+#! A <C>Canvas</C> is an area where the graphics representation of Francy lives.
 #! <P/>
 #! Please see Francy-JS for client implementation.
 
@@ -49,7 +49,7 @@ BindGlobal("CanvasObjectType", NewType(CanvasFamily, IsCanvas and IsCanvasRep));
 
 #! @Description
 #! A <C>Canvas</C> represents the base element where rendering happens. This object is inspired by
-#! the HTML canvas tag element, which is used to draw graphics in runtime via JavaScript.
+#! the HTML canvas tag element, which is used to draw graphics at runtime via JavaScript.
 #! Examples:
 #! <P/>
 #! Create a simple <C>Canvas</C>:
@@ -139,7 +139,7 @@ DeclareOperation("DrawSplash", [IsCanvas]);
 
 
 #! @Section Global
-#! In this section we show all Global Francy Canvas Records for multi purpose.
+#! In this section we show all Global Francy Canvas Records for multiple purposes.
 
 #! @Description
 #! This <C>rec</C> holds all the default settings for a <C>Canvas</C>.

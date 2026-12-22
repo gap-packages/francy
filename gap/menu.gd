@@ -42,7 +42,7 @@ BindGlobal("MenuObjectType", NewType(MenuFamily, IsMenu and IsMenuRep));
 
 #! @Description
 #! Creates a Menu with a label title and an action <C>Callback</C>.
-#! Is up to the client implementation to sort out the Menu and invoke the <C>Callback</C>.
+#! It is up to the client implementation to sort out the Menu and invoke the <C>Callback</C>.
 #! Examples:
 #! <P/>
 #! Create a <C>FrancyMenu</C>:
@@ -54,14 +54,14 @@ DeclareOperation("Menu", [IsString, IsCallback]);
 
 #! @Description
 #! Add one <C>Menu</C> to a specific <C>Menu</C> creating a Submenu.
-#! Is up to the client implementation to handle this.
+#! It is up to the client implementation to handle this.
 #! @Arguments IsMenu, [IsMenu, List(IsMenu)]
 #! @Returns <C>Menu</C>
 #DeclareOperation("Add", [IsMenu, IsMenu]);
 
 #! @Description
 #! Remove a <C>Menu</C> from a specific <C>Menu</C>.
-#! Is up to the client implementation to handle this.
+#! It is up to the client implementation to handle this.
 #! @Arguments IsMenu, [IsMenu, List(IsMenu)]
 #! @Returns <C>Menu</C>
 #DeclareOperation("Remove", [IsMenu, IsMenu]);
