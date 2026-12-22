@@ -59,7 +59,7 @@ SetPackageInfo(rec(
   ),
 
   Dependencies := rec(
-    GAP                    := ">=4.10",
+    GAP                    := ">=4.12",
     NeededOtherPackages    := [["GAPDoc", ">= 1.6.1"],
                               ["json", ">= 2.0.0"],
                               ["uuid", ">= 0.7"],
