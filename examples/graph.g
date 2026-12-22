@@ -33,13 +33,10 @@ Add(graph, shape);
 #! @BeginChunk Example_Create_Graph_4
 #! @BeginExample
 
-gap> graph := Graph(GraphType.TREE);
-<IsFrancyObject/IsFrancyGraph>
-gap> shape := Shape(ShapeType.SQUARE);
-<IsFrancyObject/IsShape>
-gap> shape1 := Shape(ShapeType.SQUARE);
-<IsFrancyObject/IsShape>
-gap> SetParentShape(shape1, shape);
+graph := Graph(GraphType.TREE);
+shape := Shape(ShapeType.SQUARE);
+shape1 := Shape(ShapeType.SQUARE);
+SetParentShape(shape1, shape);
 Add(graph, [shape, shape1]);
 
 #! @EndExample

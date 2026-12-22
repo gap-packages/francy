@@ -107,6 +107,9 @@ BindGlobal("TriggerTypeObjectType", NewType(CallbackFamily, IsTriggerType and Is
 #! Create a Noop Callback, useful for Menu holders, where no <C>Function</C> is required:
 #! @InsertChunk Example_Create_Callback_7
 #! <P/>
+#! Add and remove required arguments, one at a time or several at once:
+#! @InsertChunk Example_Create_Callback_8
+#! <P/>
 #! @Arguments IsTriggerType, IsFunction, IsList(object)
 #! @Returns <C>Callback</C>
 DeclareOperation("Callback", [IsTriggerType, IsFunction, IsList]);

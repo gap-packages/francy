@@ -135,6 +135,9 @@ BindGlobal("GraphTypeObjectType", NewType(GraphFamily, IsFrancyGraphType and IsF
 #! Create a simple <C>Graph</C> of type <C>GraphType.UNDIRECTED</C> with simple <C>Shape</C> and with a <C>TriggerEvent.RIGHT_CLICK</C> <C>Callback</C>:
 #! @InsertChunk Example_Create_Graph_3
 #! <P/>
+#! Create a simple <C>Graph</C> of type <C>GraphType.TREE</C> with two <C>Shapes</C>, one being the parent of the other:
+#! @InsertChunk Example_Create_Graph_4
+#! <P/>
 #! @Arguments IsFrancyGraphType[, IsFrancyGraphDefaults]
 #! @Returns <C>Graph</C>
 DeclareOperation("Graph", [IsFrancyGraphType, IsFrancyGraphDefaults]);
